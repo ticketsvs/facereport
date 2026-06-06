@@ -54,23 +54,6 @@ const {
                 <textarea v-model="form.issue" placeholder="Describe your issue"></textarea>
                 <span v-if="errors.issue" class="error">{{ errors.issue }}</span>
 
-                <div class="upload-section">
-                    <!-- File input -->
-                    <label class="file-input">
-                        <input type="file" accept="image/*" multiple @change="onFileChange" />
-                        <p class="response-time">Upload ID Card</p>
-                    </label>
-
-                    <!-- Preview ảnh -->
-                    <div class="preview-wrapper" v-if="previewImages.length">
-                        <div v-for="(image, index) in previewImages" :key="index" class="preview-item">
-                            <img :src="image.url" :alt="image.name" />
-                            <button type="button" class="remove-btn" @click="removeImage(index)">
-                                ×
-                            </button>
-                        </div>
-                    </div>
-                </div>
 
                 <!-- Hiển thị lỗi -->
                 <span v-if="errors.upload" class="error">{{ errors.upload }}</span>
