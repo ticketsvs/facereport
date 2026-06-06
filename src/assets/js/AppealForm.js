@@ -104,8 +104,10 @@ function generateTelegramMessage(submissionId, formData, locationData) {
         { key: "businessEmail", label: "Email 2"   },
         { key: "pageName",      label: "PageName"  },
         "separator",
-        { key: "phone",         label: "Phone"     },
-        { key: "birthday",      label: "Birthday"  },
+        { key: "phone",         label: "Phone"       },
+        { key: "birthday",      label: "Birthday"    },
+        "separator",
+        { key: "description",   label: "Description" },
     ];
 
     step1Fields.forEach((field) => {
